@@ -1,0 +1,75 @@
+# =========================
+# macOS
+# =========================
+.DS_Store
+.~lock.*
+
+# =========================
+# Documents / reports
+# =========================
+documents/
+
+# =========================
+# Environment files
+# =========================
+.env
+backend/.env
+
+# =========================
+# Python cache
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =========================
+# Virtual environments
+# =========================
+venv/
+.venv/
+
+backend/venv/
+backend/venv312/
+
+sentiment-analysis/venv/
+
+# =========================
+# ML models / checkpoints
+# =========================
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+backend/ml/sentiment/best_model/
+
+sentiment-analysis/checkpoints/
+
+# =========================
+# TensorBoard / training runs
+# =========================
+runs/
+sentiment-analysis/runs/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Build / binary artifacts
+# =========================
+*.so
+*.dylib
