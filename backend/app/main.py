@@ -7,9 +7,11 @@ from .routers import auth, interactions, lookups, movie_links, movies, recommend
 
 app = FastAPI(title="AAA Streamer API")
 
+default_cors_origins = "http://localhost:5173,http://127.0.0.1:5173"
+
 cors_origins = [
     origin.strip()
-    for origin in os.getenv("CORS_ALLOW_ORIGINS", "*").split(",")
+    for origin in os.getenv("CORS_ALLOW_ORIGINS", default_cors_origins).split(",")
     if origin.strip()
 ]
 

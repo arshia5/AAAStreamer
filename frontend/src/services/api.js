@@ -4,7 +4,7 @@ import { mockMovies, mockRecommendations, mockUser, mockComments } from "./mockD
 const USE_MOCK = false // ← true = mock data, false = real backend
 
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || "http://localhost:8000",
+  baseURL: import.meta.env.VITE_API_URL || "http://127.0.0.1:8000",
 })
 
 function saveTokens(access, refresh) {
